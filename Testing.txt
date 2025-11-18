@@ -1,0 +1,34 @@
+Caesar Cipher:
+Input: HELLO WORLD
+Expected Output: KHOOR ZRUOG
+
+Monoalphabetic:
+Input: attack at dawn
+Output varies (random mapping)
+
+Playfair:
+Input: BALLOON
+Key: MONARCHY
+Expected Output: IBSUPMZ
+
+Hill Cipher:
+Input: hi
+Expected Output: tc
+
+Vigenère:
+Input: ATTACKATDAWN
+Key: LEMON
+Expected Output: LXFOPVEFRNHR
+
+One Time Pad:
+Input: HELLO
+Output: Random (depends on key)
+
+Steganography:
+Input Message: Hello from CipherVision
+Output: Encoded image + message returns correctly on decoding
+
+DES (Simplified):
+Input: ABCDEFGH
+Key: MYSECRET
+Output: Varies (Feistel demo)
